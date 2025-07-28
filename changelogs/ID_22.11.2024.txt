@@ -1,0 +1,34 @@
+Changelog
+New Features
+
+Implemented pre-connection acceptance/rejection screen
+Added peer-to-peer video calling capabilities between consumers and providers
+Introduced comprehensive call notification system
+Created a dedicated section displaying features under development
+
+Bug Fixes & Optimizations
+UI/UX Improvements
+
+Resolved status bar and app bar icon overlap
+Fixed dashboard's upward swipe interaction with top menu and logout icons
+Corrected provider profile image display in navigation drawer
+Enhanced in-app screen navigation routes
+Improved app launch performance on lower-end devices
+
+Call-Related Fixes
+
+Corrected Agora token generation issues
+Resolved Firebase background message handler initialization
+Fixed notification-triggered call screen display when app is in foreground
+Prevented screen timeout during video calls
+
+Authentication & Profile
+
+Resolved gallery image selection during account setup
+Fixed Azure logout redirection to login screen
+Corrected random username display in Onboarding 2 screen
+
+Upcoming Features
+
+Implementation of "Unrestricted" app settings configuration to maintain background notification services
+Integration of system-level calling registration for persistent call notifications

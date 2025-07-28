@@ -1,0 +1,9 @@
+Changelog
+Integrated peer to peer audio calling
+New ongoing audio call screen
+Cleaned unused code snippets
+added call timer
+fixed flag and country code issue when updating profile
+fixed caller image aligment issue on provider side
+fixed provider image placeholder aligment if no image is set for provider
+Update availability

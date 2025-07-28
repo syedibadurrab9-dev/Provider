@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "673392268288",
+    "project_id": "jothidam-6a4d1",
+    "storage_bucket": "jothidam-6a4d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673392268288:android:157505c41e5d85d378f4e5",
+        "android_client_info": {
+          "package_name": "com.aarudam.provider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB63-7lv_e9_C9q0o3WM2iz266qfomcM0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
